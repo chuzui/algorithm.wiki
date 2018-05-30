@@ -1,0 +1,12 @@
+## Insert mode
+
+    <C-h> Delete back one character (backspace)
+    <C-w> Delete back one word
+    <C-u> Delete back to start of line
+
+    <C-r>0 paste the text from default register
+    <C-r><C-p>{register} inserts text literally and fixes any unintended indentation
+    <C-r>=6*35<CR>
+
+**zz** : redraws the screen with the current line in the middle of the window
+
