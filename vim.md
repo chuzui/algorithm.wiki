@@ -10,3 +10,7 @@
 
 **zz** : redraws the screen with the current line in the middle of the window
 
+## Visual mode
+
+    o Go to other end of highlight
+    vit select inner content of tag
