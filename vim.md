@@ -14,3 +14,11 @@
 
     o Go to other end of highlight
     vit select inner content of tag
+
+    Vr- replace each char in line with -
+
+Add **;** to the end of each line
+
+    <C-v>jj$
+    A;
+    <Esc>
