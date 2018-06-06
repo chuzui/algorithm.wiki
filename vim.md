@@ -76,3 +76,8 @@ Command | Effect
 :read !{cmd} | Execute {cmd} in the shell and insert its standard output below the cursor
 :[range]write !{cmd} | Execute {cmd} in the shell with [range] lines as standard input
 :[range]!{filter} | Filter the specified [range] through external program {filter}
+
+### Move
+
+```ge```: Backward to end of previous word
+
