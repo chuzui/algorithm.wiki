@@ -81,3 +81,18 @@ Command | Effect
 
 ```ge```: Backward to end of previous word
 
+### Markdown
+
+JamshedVesuna/vim-markdown-preview 中
+
+plugin/vim-markdown-preview.vim L132
+
+```
+let chrome_wid = system("xdotool search --name vim-markdown-preview.html - " . g:vim_markdown_preview_browser . "'")
+```
+
+改为
+
+```
+let chrome_wid = system("xdotool search --name 'vim-markdown-preview.html - " . g:vim_markdown_preview_browser . "'")
+```
